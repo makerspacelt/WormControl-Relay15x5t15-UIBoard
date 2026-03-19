@@ -31,6 +31,9 @@ sch_version="$(grep '\(rev "[^"]*\)"' project/project.kicad_sch | cut -d'"' -f2)
 sch_title="$(grep '\(title "[^"]*\)"' project/project.kicad_sch | cut -d'"' -f2)"
 echo "http://${sch_title}.makerspace.lt/v${sch_version}" \
         | qrencode -o - -l L -m1 -d256 -s5 > gen/qr_link.png
+# make qr to product link (not the board)
+echo "http://WormControl-Relay15x5t15.makerspace.lt/" \
+	| qrencode -o - -l L -m1 -d256 -s5 > gen/qr_link.png
 
 # convert png to footprint as bitmap2component cannot be used from cli
 #curl -sSL -X POST \

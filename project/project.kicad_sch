@@ -7,7 +7,7 @@
   (title_block
     (title "WormControl-Relay15x5t15-UIBoard")
     (date "2026-03-19")
-    (rev "0.4")
+    (rev "0.5")
     (company "makerspace.lt")
   )
 
@@ -2077,7 +2077,7 @@
   (symbol (lib_id "Mechanical:MountingHole_Pad") (at 165.1 168.91 0) (unit 1)
     (in_bom yes) (on_board yes) (fields_autoplaced)
     (uuid 051f83aa-1a4c-4d92-b3b9-7a1d2a40c85f)
-    (property "Reference" "H104" (id 0) (at 167.64 166.3699 0)
+    (property "Reference" "H102" (id 0) (at 167.64 166.3699 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "thread" (id 1) (at 167.64 168.9099 0)
@@ -2101,7 +2101,7 @@
   (symbol (lib_id "Device:D_Zener") (at 219.71 27.94 180) (unit 1)
     (in_bom yes) (on_board yes)
     (uuid 109f8a3c-6b0f-4520-b30b-a934945facdc)
-    (property "Reference" "D101" (id 0) (at 222.25 25.4 0)
+    (property "Reference" "D105" (id 0) (at 222.25 25.4 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "6V8" (id 1) (at 220.98 30.48 0)
@@ -2126,7 +2126,7 @@
   (symbol (lib_id "Device:LED") (at 204.47 36.83 0) (mirror x) (unit 1)
     (in_bom yes) (on_board yes)
     (uuid 20dc70bf-3b2d-4578-8d61-ce3031c3b24e)
-    (property "Reference" "D103" (id 0) (at 204.47 34.29 0))
+    (property "Reference" "D102" (id 0) (at 204.47 34.29 0))
     (property "Value" "RED" (id 1) (at 204.47 39.37 0))
     (property "Footprint" "-local:LED_1206_3216Metric_ReverseMount" (id 2) (at 204.47 36.83 0)
       (effects (font (size 1.27 1.27)) hide)
@@ -2147,7 +2147,7 @@
   (symbol (lib_id "Connector_Generic:Conn_01x16") (at 39.37 95.25 0) (mirror y) (unit 1)
     (in_bom yes) (on_board yes)
     (uuid 2b1be852-9456-4b0f-a547-0921de795e3e)
-    (property "Reference" "J104" (id 0) (at 41.91 71.12 0))
+    (property "Reference" "J101" (id 0) (at 41.91 71.12 0))
     (property "Value" "Front" (id 1) (at 41.91 73.66 0))
     (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical_SMD" (id 2) (at 39.37 95.25 0)
       (effects (font (size 1.27 1.27)) hide)
@@ -2209,7 +2209,7 @@
   (symbol (lib_id "power:PWR_FLAG") (at 147.32 177.8 0) (unit 1)
     (in_bom yes) (on_board yes) (fields_autoplaced)
     (uuid 393dc83d-1c2f-450e-8414-29dd42ab26a7)
-    (property "Reference" "#FLG0103" (id 0) (at 147.32 175.895 0)
+    (property "Reference" "#FLG0102" (id 0) (at 147.32 175.895 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "PWR_FLAG" (id 1) (at 149.86 176.5299 0)
@@ -2247,7 +2247,7 @@
   (symbol (lib_id "Connector_Generic_MountingPin:Conn_01x24_MountingPin") (at 241.3 105.41 0) (unit 1)
     (in_bom yes) (on_board yes)
     (uuid 3ccb35ae-5136-4707-82f3-14ec5132a1c1)
-    (property "Reference" "J105" (id 0) (at 246.38 102.87 0))
+    (property "Reference" "J102" (id 0) (at 246.38 102.87 0))
     (property "Value" "FFC" (id 1) (at 246.38 106.68 0))
     (property "Footprint" "-local:AFC11-S24ICC-00" (id 2) (at 241.3 105.41 0)
       (effects (font (size 1.27 1.27)) hide)
@@ -2291,7 +2291,7 @@
   (symbol (lib_id "Device:LED") (at 204.47 45.72 0) (mirror x) (unit 1)
     (in_bom yes) (on_board yes)
     (uuid 434d360f-ed44-4702-9bcd-20da45b3a524)
-    (property "Reference" "D104" (id 0) (at 204.47 43.18 0))
+    (property "Reference" "D103" (id 0) (at 204.47 43.18 0))
     (property "Value" "RED" (id 1) (at 204.47 48.26 0))
     (property "Footprint" "-local:LED_1206_3216Metric_ReverseMount" (id 2) (at 204.47 45.72 0)
       (effects (font (size 1.27 1.27)) hide)
@@ -2333,18 +2333,18 @@
   (symbol (lib_id "Sensor_Temperature:TMP101") (at 114.3 53.34 0) (unit 1)
     (in_bom yes) (on_board yes)
     (uuid 55cbd1b5-ecb1-4b1b-9a94-3461217e0d3f)
-    (property "Reference" "U102" (id 0) (at 107.95 44.45 0))
-    (property "Value" "GX101" (id 1) (at 109.22 62.23 0))
-    (property "Footprint" "Package_TO_SOT_SMD:SOT-23-6" (id 2) (at 115.57 62.23 0)
+    (property "Reference" "U101" (id 0) (at 107.95 44.45 0))
+    (property "Value" "TMP102" (id 1) (at 109.22 62.23 0))
+    (property "Footprint" "-local:SOT-563" (id 2) (at 115.57 62.23 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
-    (property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2409280202_GXCAS-GX101S_C5441728.pdf" (id 3) (at 115.57 64.77 0)
+    (property "Datasheet" "https://www.lcsc.com/datasheet/C99269.pdf" (id 3) (at 115.57 64.77 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "jlc-part-type" "E" (id 4) (at 114.3 53.34 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (property "lcsc#" "C5441728" (id 5) (at 114.3 53.34 0)
+    (property "lcsc#" "C99269" (id 5) (at 114.3 53.34 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (pin "1" (uuid aad9b46c-0742-4ec1-bd87-72b130651894))
@@ -2358,7 +2358,7 @@
   (symbol (lib_id "Device:LED") (at 204.47 54.61 0) (mirror x) (unit 1)
     (in_bom yes) (on_board yes)
     (uuid 58d2e09d-0b2d-49fc-98cb-15f0baad5ff3)
-    (property "Reference" "D105" (id 0) (at 204.47 52.07 0))
+    (property "Reference" "D104" (id 0) (at 204.47 52.07 0))
     (property "Value" "RED" (id 1) (at 204.47 57.15 0))
     (property "Footprint" "-local:LED_1206_3216Metric_ReverseMount" (id 2) (at 204.47 54.61 0)
       (effects (font (size 1.27 1.27)) hide)
@@ -2442,7 +2442,7 @@
   (symbol (lib_id "Device:LED") (at 204.47 27.94 0) (mirror x) (unit 1)
     (in_bom yes) (on_board yes)
     (uuid 94fedc4d-27a6-483d-887d-f4bcff3f8b56)
-    (property "Reference" "D102" (id 0) (at 204.47 25.4 0))
+    (property "Reference" "D101" (id 0) (at 204.47 25.4 0))
     (property "Value" "RED" (id 1) (at 204.47 30.48 0))
     (property "Footprint" "-local:LED_1206_3216Metric_ReverseMount" (id 2) (at 204.47 27.94 0)
       (effects (font (size 1.27 1.27)) hide)
@@ -2463,7 +2463,7 @@
   (symbol (lib_id "Device:C") (at 127 53.34 0) (unit 1)
     (in_bom yes) (on_board yes)
     (uuid af92851c-b649-444d-afad-7ba4c5709184)
-    (property "Reference" "C102" (id 0) (at 129.54 53.34 0)
+    (property "Reference" "C101" (id 0) (at 129.54 53.34 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "100n" (id 1) (at 128.27 55.88 0)
@@ -2508,7 +2508,7 @@
   (symbol (lib_id "Mechanical:MountingHole_Pad") (at 153.67 168.91 0) (unit 1)
     (in_bom yes) (on_board yes) (fields_autoplaced)
     (uuid e0514ed5-8adc-4d24-bdfe-1502ec1f4762)
-    (property "Reference" "H103" (id 0) (at 156.21 166.3699 0)
+    (property "Reference" "H101" (id 0) (at 156.21 166.3699 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "thread" (id 1) (at 156.21 168.9099 0)
@@ -2553,7 +2553,7 @@
   (symbol (lib_id "power:PWR_FLAG") (at 115.57 43.18 0) (unit 1)
     (in_bom yes) (on_board yes)
     (uuid fb01903b-8f49-43a3-9da4-34556639409f)
-    (property "Reference" "#FLG0104" (id 0) (at 115.57 41.275 0)
+    (property "Reference" "#FLG0101" (id 0) (at 115.57 41.275 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "PWR_FLAG" (id 1) (at 116.84 41.91 0)
@@ -2674,17 +2674,17 @@
   )
 
   (symbol_instances
-    (path "/393dc83d-1c2f-450e-8414-29dd42ab26a7"
-      (reference "#FLG0103") (unit 1) (value "PWR_FLAG") (footprint "")
-    )
     (path "/fb01903b-8f49-43a3-9da4-34556639409f"
-      (reference "#FLG0104") (unit 1) (value "PWR_FLAG") (footprint "")
+      (reference "#FLG0101") (unit 1) (value "PWR_FLAG") (footprint "")
+    )
+    (path "/393dc83d-1c2f-450e-8414-29dd42ab26a7"
+      (reference "#FLG0102") (unit 1) (value "PWR_FLAG") (footprint "")
     )
     (path "/e3c417ce-36bc-4032-ad2f-baf14f130df6/397f5711-6e17-4b7f-9bf3-7646541353e6"
       (reference "#FLG0201") (unit 1) (value "PWR_FLAG") (footprint "")
     )
     (path "/af92851c-b649-444d-afad-7ba4c5709184"
-      (reference "C102") (unit 1) (value "100n") (footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+      (reference "C101") (unit 1) (value "100n") (footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
     )
     (path "/e3c417ce-36bc-4032-ad2f-baf14f130df6/c99810ba-22ac-4b7f-b645-62a7603536c7"
       (reference "C201") (unit 1) (value "22u/25v") (footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
@@ -2701,20 +2701,20 @@
     (path "/e3c417ce-36bc-4032-ad2f-baf14f130df6/21932062-abdc-44c7-b647-1d2cacc5f37c"
       (reference "C205") (unit 1) (value "10u/50v") (footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
     )
-    (path "/109f8a3c-6b0f-4520-b30b-a934945facdc"
-      (reference "D101") (unit 1) (value "6V8") (footprint "Diode_SMD:D_SOD-323_HandSoldering")
-    )
     (path "/94fedc4d-27a6-483d-887d-f4bcff3f8b56"
-      (reference "D102") (unit 1) (value "RED") (footprint "-local:LED_1206_3216Metric_ReverseMount")
+      (reference "D101") (unit 1) (value "RED") (footprint "-local:LED_1206_3216Metric_ReverseMount")
     )
     (path "/20dc70bf-3b2d-4578-8d61-ce3031c3b24e"
-      (reference "D103") (unit 1) (value "RED") (footprint "-local:LED_1206_3216Metric_ReverseMount")
+      (reference "D102") (unit 1) (value "RED") (footprint "-local:LED_1206_3216Metric_ReverseMount")
     )
     (path "/434d360f-ed44-4702-9bcd-20da45b3a524"
-      (reference "D104") (unit 1) (value "RED") (footprint "-local:LED_1206_3216Metric_ReverseMount")
+      (reference "D103") (unit 1) (value "RED") (footprint "-local:LED_1206_3216Metric_ReverseMount")
     )
     (path "/58d2e09d-0b2d-49fc-98cb-15f0baad5ff3"
-      (reference "D105") (unit 1) (value "RED") (footprint "-local:LED_1206_3216Metric_ReverseMount")
+      (reference "D104") (unit 1) (value "RED") (footprint "-local:LED_1206_3216Metric_ReverseMount")
+    )
+    (path "/109f8a3c-6b0f-4520-b30b-a934945facdc"
+      (reference "D105") (unit 1) (value "6V8") (footprint "Diode_SMD:D_SOD-323_HandSoldering")
     )
     (path "/e3c417ce-36bc-4032-ad2f-baf14f130df6/2ef101b2-26c1-4737-8591-5896e5c46b05"
       (reference "D201") (unit 1) (value "RED") (footprint "-local:LED_1206_3216Metric_ReverseMount")
@@ -2771,16 +2771,16 @@
       (reference "G102") (unit 1) (value "LOGO_KMS") (footprint "-local:logo_kms_small_silkscreen")
     )
     (path "/e0514ed5-8adc-4d24-bdfe-1502ec1f4762"
-      (reference "H103") (unit 1) (value "thread") (footprint "-local:post_m3x12.5mm")
+      (reference "H101") (unit 1) (value "thread") (footprint "-local:post_m3x12.5mm")
     )
     (path "/051f83aa-1a4c-4d92-b3b9-7a1d2a40c85f"
-      (reference "H104") (unit 1) (value "thread") (footprint "-local:post_m3x12.5mm")
+      (reference "H102") (unit 1) (value "thread") (footprint "-local:post_m3x12.5mm")
     )
     (path "/2b1be852-9456-4b0f-a547-0921de795e3e"
-      (reference "J104") (unit 1) (value "Front") (footprint "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical_SMD")
+      (reference "J101") (unit 1) (value "Front") (footprint "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical_SMD")
     )
     (path "/3ccb35ae-5136-4707-82f3-14ec5132a1c1"
-      (reference "J105") (unit 1) (value "FFC") (footprint "-local:AFC11-S24ICC-00")
+      (reference "J102") (unit 1) (value "FFC") (footprint "-local:AFC11-S24ICC-00")
     )
     (path "/4bd3d4ce-3dc4-4b6e-a3a8-dd9449f757cb"
       (reference "R101") (unit 1) (value "47k") (footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
@@ -2797,11 +2797,14 @@
     (path "/917fa718-eeda-48b1-acb9-07ece7bcc15f"
       (reference "R105") (unit 1) (value "4k7") (footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
     )
+    (path "/e3c417ce-36bc-4032-ad2f-baf14f130df6/b2a81087-29dd-4ba6-ad68-42f593541ea7"
+      (reference "R201") (unit 1) (value "330") (footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
+    )
     (path "/31ea46bd-22be-48af-ad7d-94429ddced08"
       (reference "SW101") (unit 1) (value "SW_DIP_x04") (footprint "-local:SW_DIP_SPSTx04_Slide_6.2x11.16mm_P2.54mm")
     )
     (path "/55cbd1b5-ecb1-4b1b-9a94-3461217e0d3f"
-      (reference "U102") (unit 1) (value "GX101") (footprint "Package_TO_SOT_SMD:SOT-23-6")
+      (reference "U101") (unit 1) (value "TMP102") (footprint "-local:SOT-563")
     )
     (path "/e3c417ce-36bc-4032-ad2f-baf14f130df6/95dcdad2-39b4-4cf4-ba3f-0d1a6d4d30a8"
       (reference "U201") (unit 1) (value "74HC595") (footprint "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm")
