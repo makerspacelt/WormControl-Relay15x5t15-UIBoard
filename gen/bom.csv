@@ -12,5 +12,5 @@
 "11","Resistor","R","R101","47k","R_0805_2012Metric_Pad1.20x1.40mm_HandSolder","1"," ","~","C17713","B"
 "12","4x DIP Switch, Single Pole Single Throw (SPST) switch, small symbol","SW_DIP_x04","SW101","SW_DIP_x04","SW_DIP_SPSTx04_Slide_6.2x11.16mm_P2.54mm","1"," ","https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_KAIFENG-KF1027B-04P-G00-DFT-01B_C976366.pdf","C976366","E"
 "13","8-bit serial in/out Shift Register 3-State Outputs","74HC595","U201,U202","74HC595","SOIC-16_3.9x9.9mm_P1.27mm","2"," ","https://www.lcsc.com/datasheet/lcsc_datasheet_2407241044_Nexperia-74HC595D-118_C5947.pdf","C5947","B"
-"14","Digital Temperature Sensor with I2C/SMBus Interface, +/-2° C, one-shot conversion, alert, SOT-23-6","TMP101","U101","TMP102","SOT-563","1"," ","https://www.lcsc.com/datasheet/C99269.pdf","C99269","E"
+"14","Digital Temperature Sensor, +/- 3 °C, low-Power, SMBus, 12 bit, Two-Wire Serial Interface, SOT-563","TMP102xxDRL","U101","TMP102","SOT-563","1"," ","https://www.ti.com/lit/ds/symlink/tmp102.pdf","C99269","E"
 "15","Darlington Transistor Arrays, SOIC18/DIP18","ULN2803A","U203,U204","ULN2803A","SOIC-18W_7.5x11.6mm_P1.27mm","2"," ","https://www.lcsc.com/datasheet/lcsc_datasheet_2311091738_UMW-Youtai-Semiconductor-Co---Ltd--ULN2803A_C845537.pdf","C845537","E"
